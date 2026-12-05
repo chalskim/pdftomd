@@ -1,0 +1,8 @@
+**/node_modules/
+**/.venv/
+**/__pycache__/
+*.pyc
+frontend/dist/
+backend/uploads/
+backend/tessdata/osd.traineddata
+.DS_Store

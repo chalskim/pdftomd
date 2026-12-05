@@ -33,4 +33,5 @@ RUN mkdir -p backend/uploads && chmod -R 777 backend/uploads
 ENV PYTHONUNBUFFERED=1
 WORKDIR /app/backend
 EXPOSE 7860
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "7860"]
+# Render 는 PORT 환경변수, HF Spaces 는 기본 7860
+CMD ["sh", "-c", "uvicorn main:app --host 0.0.0.0 --port ${PORT:-7860}"]
